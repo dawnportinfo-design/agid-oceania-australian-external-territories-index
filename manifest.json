@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "agid-index-repository-manifest-v0.1",
+  "repository": "agid-oceania-australian-external-territories-index",
+  "kind": "region-index",
+  "owner": "dawnportinfo-design",
+  "canonicalContinent": "oceania",
+  "region": "australian_external_territories",
+  "stage": "wave-0-index",
+  "dataReady": true,
+  "sourcePlanVersion": "agid-oceania-repository-creation-plan-v1",
+  "generatedAt": "2026-06-29T04:38:23.701Z",
+  "privacy": {
+    "rawAddressStorage": false,
+    "recipientStorage": false,
+    "precisePrivateCoordinates": false,
+    "witnessMaterial": false,
+    "privateKeys": false
+  },
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-cc",
+      "kind": "country-parent",
+      "countryCode": "CC",
+      "countryName": "Cocos (Keeling) Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-cx",
+      "kind": "country-parent",
+      "countryCode": "CX",
+      "countryName": "Christmas Island",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-nf",
+      "kind": "country-parent",
+      "countryCode": "NF",
+      "countryName": "Norfolk Island",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-hm",
+      "kind": "country-parent",
+      "countryCode": "HM",
+      "countryName": "Heard Island and McDonald Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-au-at",
+      "kind": "country-parent",
+      "countryCode": "AU-AT",
+      "countryName": "Australian Antarctic Territory",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-au-cs",
+      "kind": "country-parent",
+      "countryCode": "AU-CS",
+      "countryName": "Coral Sea Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    },
+    {
+      "repository": "agid-country-au-ac",
+      "kind": "country-parent",
+      "countryCode": "AU-AC",
+      "countryName": "Ashmore and Cartier Islands",
+      "stage": "wave-1-country-parent",
+      "dataReady": false
+    }
+  ]
+}

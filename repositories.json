@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "agid-related-repositories-v0.1",
+  "repository": "agid-oceania-australian-external-territories-index",
+  "relatedRepositories": [
+    {
+      "repository": "agid-country-cc",
+      "kind": "country-parent",
+      "region": "australian_external_territories",
+      "countryCode": "CC",
+      "countryName": "Cocos (Keeling) Islands",
+      "parentRepository": "agid-oceania-australian-external-territories-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Cocos (Keeling) Islands; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-cx",
+      "kind": "country-parent",
+      "region": "australian_external_territories",
+      "countryCode": "CX",
+      "countryName": "Christmas Island",
+      "parentRepository": "agid-oceania-australian-external-territories-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Christmas Island; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-nf",
+      "kind": "country-parent",
+      "region": "australian_external_territories",
+      "countryCode": "NF",
+      "countryName": "Norfolk Island",
+      "parentRepository": "agid-oceania-australian-external-territories-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Norfolk Island; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-hm",
+      "kind": "country-parent",
+      "region": "australian_external_territories",
+      "countryCode": "HM",
+      "countryName": "Heard Island and McDonald Islands",
+      "parentRepository": "agid-oceania-australian-external-territories-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Heard Island and McDonald Islands; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-au-at",
+      "kind": "country-parent",
+      "region": "australian_external_territories",
+      "countryCode": "AU-AT",
+      "countryName": "Australian Antarctic Territory",
+      "parentRepository": "agid-oceania-australian-external-territories-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Australian Antarctic Territory; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-au-cs",
+      "kind": "country-parent",
+      "region": "australian_external_territories",
+      "countryCode": "AU-CS",
+      "countryName": "Coral Sea Islands",
+      "parentRepository": "agid-oceania-australian-external-territories-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Coral Sea Islands; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    },
+    {
+      "repository": "agid-country-au-ac",
+      "kind": "country-parent",
+      "region": "australian_external_territories",
+      "countryCode": "AU-AC",
+      "countryName": "Ashmore and Cartier Islands",
+      "parentRepository": "agid-oceania-australian-external-territories-index",
+      "stage": "wave-1-country-parent",
+      "githubCreateNow": false,
+      "dataReady": false,
+      "creationRationale": "Country and territory parents wait for maintainers, source licenses, postal policy, address hierarchy rules, quality gates, and no-raw checks.",
+      "description": "AGID country or territory pack for Ashmore and Cartier Islands; stores safe rules, sources, quality gates, and synthetic fixtures only."
+    }
+  ]
+}

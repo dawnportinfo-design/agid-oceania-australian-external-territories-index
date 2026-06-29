@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "agid-quality-gates-v0.1",
+  "repository": "agid-oceania-australian-external-territories-index",
+  "gates": [
+    {
+      "id": "json-valid",
+      "required": true
+    },
+    {
+      "id": "no-raw-address",
+      "required": true
+    },
+    {
+      "id": "source-license-declared",
+      "required": true
+    },
+    {
+      "id": "breadcrumb-reconstruction-defined",
+      "required": true
+    },
+    {
+      "id": "postal-status-declared",
+      "required": true
+    },
+    {
+      "id": "large-gis-externalized",
+      "required": true
+    }
+  ]
+}
