@@ -2,15 +2,18 @@
   "schemaVersion": "agid-source-policy-v0.1",
   "repository": "agid-oceania-australian-external-territories-index",
   "sourcePolicy": [
-    "Prefer official government, postal, open GIS, and openly licensed hydrographic sources.",
-    "Keep large GIS extracts, tiles, building polygons, search indexes, and generated caches outside GitHub.",
-    "Track upstream licenses before publishing any country or territory data pack."
+    "Prefer official government, postal, maritime, aviation, open GIS, hydrographic, and openly licensed map sources.",
+    "Keep large GIS extracts, tiles, building polygons, search indexes, routing networks, hydrographic datasets, and generated caches outside GitHub.",
+    "Track upstream licenses before publishing any country, island, atoll, territory, or maritime-adjacent data pack.",
+    "No-postal-code, postal-weak, island, maritime, polar, remote, or special regions require explicit display and source policy before data publication."
   ],
   "noRawMaterial": [
     "raw personal address",
     "recipient record",
     "precise private coordinate",
     "witness material",
-    "private key"
+    "private key",
+    "proof secret",
+    "carrier operational record"
   ]
 }
